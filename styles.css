@@ -1,0 +1,103 @@
+:root{--paper:#f8f6ed;--card:#fbf9f1;--ink:#151812;--muted:#4c544a;--green:#206449;--tint:#e4eee0;--rule:#c7ccbb;--grid:rgba(64,88,53,.083);--mono:ui-monospace,'Courier New',monospace;--sans:Arial,Helvetica,sans-serif;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box} html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:linear-gradient(to right,var(--grid) 1px,transparent 1px),linear-gradient(to bottom,var(--grid) 1px,transparent 1px),var(--paper);background-size:24px 24px;font:1rem/1.52 var(--sans)}a{color:inherit;text-decoration:none}a:focus-visible,summary:focus-visible{outline:2px solid var(--green);outline-offset:4px}h1,h2,h3,p,dl,dd,ol,ul,figure{margin:0}.shell{max-width:1184px;width:calc(100% - 36px);margin-inline:auto}.skip{position:fixed;z-index:3;left:12px;top:10px;transform:translateY(-160%);background:var(--ink);color:#fff;padding:10px 14px}.skip:focus{transform:none}
+.masthead{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:8px;border-bottom:1px solid var(--rule)}.brand,.footer,.micro,.index,.figure-bar,.figure-foot{font-family:var(--mono);font-weight:700;letter-spacing:.085em}.brand{font-size:.71rem;display:flex;align-items:center;gap:9px}.brand img{display:block}.brand span{display:none}nav{display:flex;gap:2px;align-items:center}nav a{min-height:44px;display:grid;place-items:center;padding-inline:8px;font-weight:700;font-size:.86rem}nav a:hover,.footer a:hover{color:var(--green);text-decoration:underline;text-underline-offset:4px}
+.hero{display:grid;gap:32px;padding:44px 0 43px;align-items:center}.index{font-size:.74rem;color:var(--muted);display:flex;gap:9px;align-items:center}.index span{display:grid;place-items:center;color:var(--green);border:1px solid var(--rule);border-radius:5px;background:var(--card);line-height:1;padding:5px 6px}.hero h1,.section-heading h2{font-weight:900;letter-spacing:-.067em;line-height:.92}.hero h1{margin-top:18px;font-size:clamp(3.19rem,14.55vw,5.2rem)}.dot{color:var(--green)}.note{color:var(--green);font:italic 1.18rem/1.3 var(--serif);margin-top:11px}.hero .note{margin-top:15px;font-size:clamp(1.27rem,4.9vw,1.95rem)}.hero-desc{margin-top:16px;max-width:39ch;font-size:1.02rem;color:var(--muted)}.actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}.button{padding:10px 11px;border:1px solid var(--green);border-radius:7px;min-height:45px;display:inline-flex;align-items:center;justify-content:space-between;gap:9px;font-weight:700;font-size:.84rem}.button span{font-size:1rem;line-height:1}.primary{background:var(--green);color:#fff}.primary:hover{background:#164a36}.secondary{color:var(--green);background:var(--card)}.secondary:hover{background:var(--tint)}
+.workflow{border:1px solid var(--rule);border-radius:13px;background:var(--card);max-width:500px;width:100%;overflow:hidden}.figure-bar,.figure-foot{font-size:.66rem;color:var(--green);display:flex;align-items:center;justify-content:space-between;gap:10px}.figure-bar{padding:11px 14px;border-bottom:1px solid var(--rule);background:var(--tint)}.workflow figcaption{font-size:1.18rem;font-weight:800;letter-spacing:-.03em;padding:13px 14px 9px}.workflow ol{list-style:none;padding:0 14px}.workflow li{border:1px solid var(--rule);border-radius:6px;display:grid;grid-template-columns:36px 1fr;position:relative;align-items:center;min-height:38px;background:var(--paper);font-size:.87rem}.workflow li+li{margin-top:10px}.workflow li+li::before{content:'';height:10px;border-left:1px solid var(--green);position:absolute;left:17px;bottom:100%}.workflow li span{font:700 .72rem var(--mono);color:var(--green);text-align:center;border-right:1px solid var(--rule);padding-block:4px}.workflow li b{padding-left:10px}.figure-foot{padding:11px 14px 13px}.figure-foot span{width:100%;height:1px;position:relative;background:var(--green);margin-inline:2px 4px}.figure-foot span::after{content:'';position:absolute;right:0;top:-3px;width:6px;height:6px;border-top:1px solid var(--green);border-right:1px solid var(--green);transform:rotate(45deg)}
+.sheet{border-top:1px solid var(--rule);padding:40px 0;scroll-margin-top:12px}.section-heading{margin-bottom:20px}.section-heading h2{font-size:clamp(2.45rem,10.3vw,5.1rem);margin-top:12px}.about-grid,.work-grid{display:grid;gap:12px}.intro{max-width:48ch;color:var(--muted);font-size:1.02rem}.card{background:var(--card);border:1px solid var(--rule);border-radius:11px}.timeline{padding:0 14px}.timeline div{padding:12px 0}.timeline div+div{border-top:1px solid var(--rule)}.micro,.timeline dt{font:700 .69rem/1.4 var(--mono);letter-spacing:.077em;color:var(--green);display:block}.timeline dd{margin-top:3px;color:var(--muted);font-size:.91rem}.timeline strong{color:var(--ink);font-size:1.02rem}.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));list-style:none;gap:9px;padding:0}.skills li{padding:12px;min-height:84px;display:flex;justify-content:space-between;flex-flow:column;gap:6px}.skills strong{line-height:1.2;overflow-wrap:anywhere;letter-spacing:-.023em}.work-card{padding:15px;display:flex;flex-direction:column}.work-card h3{font-size:1.49rem;letter-spacing:-.045em;line-height:1.05;margin:7px 0 8px}.work-card p:not(.micro){color:var(--muted);max-width:45ch;margin-bottom:15px}.flow{display:flex;flex-wrap:wrap;align-items:center;gap:5px;color:var(--green);font:700 .68rem var(--mono);margin-top:auto;min-height:44px}.flow span:not([aria-hidden]){border:1px solid var(--rule);border-radius:5px;background:var(--tint);padding:5px}.work-card details{border-top:1px solid var(--rule);margin-top:auto;color:var(--green)}summary{min-height:44px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;list-style:none;color:var(--green);font-size:.88rem;font-weight:700;gap:8px}summary::-webkit-details-marker{display:none}summary span::before{content:'+'}details[open] summary span::before{content:'−'}summary:hover{text-decoration:underline;text-underline-offset:4px}.lessons{padding:0 0 4px 23px;font-size:.85rem;color:var(--muted);line-height:1.55;columns:2;column-gap:22px}.lessons li{break-inside:avoid;padding-right:2px}
+address{display:grid;gap:6px;font-style:normal}.contact-row{display:flex;align-items:center;justify-content:space-between;gap:9px;min-height:51px;border:1px solid var(--rule);border-radius:7px;background:var(--card);padding:8px 12px;line-height:1.27}.contact-row strong{font-size:clamp(.86rem,3.6vw,1rem);overflow-wrap:anywhere}.contact-row>span:last-child{color:var(--green)}.contact-row:hover{background:var(--tint)}.footer{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:60px;border-top:1px solid var(--rule);color:var(--muted);font-size:.62rem}.footer a{min-height:44px;display:flex;gap:4px;align-items:center;text-align:right}
+@media(min-width:425px){.brand span{display:inline}}
+@media(min-width:730px){.shell{width:calc(100% - 80px)}.masthead{min-height:77px}.brand{font-size:.78rem}nav{gap:12px}nav a{padding-inline:9px}.hero{grid-template-columns:minmax(0,1.47fr) minmax(0,1fr);gap:clamp(28px,5vw,88px);padding:71px 0 70px}.hero h1{font-size:clamp(4.8rem,9.25vw,8.2rem);margin-top:21px}.hero-desc{font-size:1.13rem;margin-top:20px}.actions{margin-top:24px;gap:11px}.button{padding-inline:14px;font-size:.9rem}.workflow figcaption{font-size:clamp(1.24rem,2.34vw,2rem);padding:17px 18px 11px}.figure-bar,.figure-foot{font-size:.74rem;padding:12px 18px}.workflow ol{padding-inline:18px}.workflow li{grid-template-columns:46px 1fr;font-size:1rem;min-height:47px}.workflow li+li{margin-top:13px}.workflow li+li::before{left:22px;height:13px}.workflow li b{padding-left:12px}.sheet{padding:53px 0}.section-heading{margin-bottom:25px}.about-grid,.work-grid{grid-template-columns:1fr 1fr;gap:18px}.intro{font-size:1.14rem;align-self:center}.timeline{padding-inline:17px}.skills{grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}.skills li{min-height:90px;padding:15px}.skills strong{font-size:1.16rem}.work-card{padding:19px}.work-card h3{font-size:1.8rem}.contact{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:center}.contact .section-heading{margin-bottom:0}.footer{min-height:68px;font-size:.69rem}}
+@media(min-width:1040px){.hero{padding:88px 0}.hero .workflow{transform:translateY(8px)}.sheet{padding:63px 0}.about-grid,.work-grid,.contact{gap:24px}.skills{gap:16px}.skills li{min-height:99px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.intro p+p{margin-top:.85em}.about-grid .timeline{align-self:start}
+
+/* ---------- motion, hover states and reading aids ---------- */
+.progress{position:fixed;inset:0 0 auto;height:2px;z-index:4;pointer-events:none}
+.progress span{display:block;height:100%;width:100%;background:var(--green);transform:scaleX(0);transform-origin:0 50%}
+.js .progress span{transition:transform .12s linear}
+
+/* reveals: real travel plus a mask on the big type; transform, opacity and clip only, so nothing reflows */
+.js [data-reveal]{opacity:0;transform:translate3d(0,30px,0);transition:opacity .6s cubic-bezier(.19,1,.22,1) var(--d,0ms),transform .8s cubic-bezier(.19,1,.22,1) var(--d,0ms)}
+.js [data-reveal].is-in{opacity:1;transform:none}
+.js .hero-title[data-reveal]{opacity:1;transform:none;transition:none}
+.js .hero-title h1{clip-path:inset(0 0 112% 0);transform:translate3d(0,38px,0);transition:clip-path 1s cubic-bezier(.19,1,.22,1) .07s,transform 1s cubic-bezier(.19,1,.22,1) .07s}
+.js .hero-title.is-in h1{clip-path:inset(-20% 0 -20% 0);transform:none}
+.js .section-heading[data-reveal] h2{clip-path:inset(0 0 112% 0);transform:translate3d(0,26px,0);transition:clip-path .9s cubic-bezier(.19,1,.22,1) .08s,transform .9s cubic-bezier(.19,1,.22,1) .08s}
+.js .section-heading[data-reveal].is-in h2{clip-path:inset(-20% 0 -20% 0);transform:none}
+.js .hero .note[data-reveal]::after{content:'';position:absolute;left:0;bottom:-9px;width:88px;height:2px;background:var(--green);transform:scaleX(0);transform-origin:0 50%;transition:transform .95s cubic-bezier(.19,1,.22,1) .45s}
+.js .hero .note[data-reveal].is-in::after{transform:scaleX(1)}
+.hero .note{position:relative}
+
+/* cards arrive with a touch of scale so the stagger is felt */
+.js .work-card[data-reveal]{transform:translate3d(0,36px,0) scale(.986)}
+.js .work-card[data-reveal].is-in{transform:none}
+.js .skills li[data-reveal]{transform:translate3d(0,26px,0) scale(.97)}
+.js .skills li[data-reveal].is-in{transform:none}
+
+/* navigation: the marker slides in and the active item gets a tint */
+nav a{position:relative;border-radius:6px;transition:color .3s ease,background-color .34s ease}
+nav a::after{content:'';position:absolute;left:8px;right:8px;bottom:7px;height:2px;background:var(--green);transform:scaleX(0);transform-origin:0 50%;transition:transform .4s cubic-bezier(.22,.61,.36,1)}
+nav a:hover::after,nav a[aria-current="true"]::after{transform:scaleX(1)}
+nav a[aria-current="true"]{color:var(--green);background:var(--tint);text-decoration:none}
+nav a:hover{color:var(--green);text-decoration:none}
+
+/* cards, buttons and rows: quiet hover and focus feedback */
+.card,.button,.contact-row,.contact-row>span:last-child,.button span,.workflow li{transition:transform .24s ease,border-color .24s ease,box-shadow .24s ease,background-color .24s ease,color .24s ease}
+.button:active{transform:translateY(1px)}
+.card:focus-within{border-color:#9db499;box-shadow:0 10px 22px -18px rgba(21,24,18,.85)}
+@media (hover:hover){
+  .work-card:hover,.work-card[data-reveal].is-in:hover,
+  .skills li:hover,.skills li[data-reveal].is-in:hover{transform:translateY(-3px);border-color:#a8bda0;box-shadow:0 12px 24px -20px rgba(21,24,18,.9)}
+  .button:hover span{transform:translateY(1px)}
+  .button.primary:hover span{transform:translateY(2px)}
+  .contact-row:hover,.contact-row[data-reveal].is-in:hover{transform:translateY(-1px)}
+  .contact-row:hover>span:last-child{transform:translateX(3px)}
+  .workflow li:hover{border-color:#a8bda0}
+}
+
+/* FIELD NOTES card: steps build in order, connectors draw, then the output line draws and pulses */
+.figure-foot span{background:none}
+.figure-foot span::after{content:none}
+.figure-foot .line{position:absolute;left:0;right:0;top:0;height:1px;background:var(--green)}
+.figure-foot .tip{position:absolute;right:0;top:-3px;width:6px;height:6px;border-top:1px solid var(--green);border-right:1px solid var(--green);transform:rotate(45deg)}
+.figure-foot .pulse{position:absolute;left:2px;top:-2px;width:5px;height:5px;border-radius:50%;background:var(--green);opacity:0}
+.js .workflow ol li{opacity:0;transform:translate3d(-14px,18px,0)}
+.js .workflow.is-in ol li{opacity:1;transform:none;transition:opacity .5s ease,transform .62s cubic-bezier(.19,1,.22,1),border-color .24s ease}
+.js .workflow.is-in ol li:nth-child(1){transition-delay:.35s}
+.js .workflow.is-in ol li:nth-child(2){transition-delay:.58s}
+.js .workflow.is-in ol li:nth-child(3){transition-delay:.81s}
+.js .workflow li+li::before{transform:scaleY(0);transform-origin:50% 100%;transition:transform .4s ease}
+.js .workflow.is-in li+li::before{transform:scaleY(1)}
+.js .workflow.is-in li:nth-child(2)::before{transition-delay:.56s}
+.js .workflow.is-in li:nth-child(3)::before{transition-delay:.79s}
+.js .workflow .figure-foot .line{transform:scaleX(0);transform-origin:0 50%;transition:transform .9s cubic-bezier(.19,1,.22,1) 1.02s}
+.js .workflow.is-in .figure-foot .line{transform:scaleX(1)}
+.js .workflow .figure-foot .tip{opacity:0;transition:opacity .3s ease 1.75s}
+.js .workflow.is-in .figure-foot .tip{opacity:1}
+.js .workflow.is-in .figure-foot .pulse{animation:line-pulse 4.2s cubic-bezier(.45,.05,.55,.95) 2.2s infinite}
+@keyframes line-pulse{
+  0%{left:2px;opacity:0}
+  10%{opacity:.9}
+  82%{opacity:.9}
+  100%{left:calc(100% - 7px);opacity:0}
+}
+
+/* keeps the desktop nudge of the figure after it reveals */
+@media (min-width:1040px){
+  .js .hero .workflow[data-reveal].is-in{transform:translateY(8px)}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js [data-reveal],.js .hero-title h1,.js .section-heading[data-reveal] h2,
+  .js .work-card[data-reveal],.js .skills li[data-reveal],
+  .js .workflow ol li,.js .workflow li+li::before,.js .workflow .figure-foot .line{opacity:1!important;transform:none!important;clip-path:none!important;transition:none!important}
+  .js .hero .note[data-reveal]::after{transform:scaleX(1)!important;transition:none!important}
+  .js .workflow .figure-foot .tip{opacity:1!important;transition:none!important}
+  .js .workflow.is-in .figure-foot .pulse{animation:none!important;opacity:0!important}
+  .js .progress span{transition:none}
+  .card,.button,.contact-row,.contact-row>span:last-child,.button span,.workflow li{transition:none}
+  .work-card:hover,.skills li:hover,.contact-row:hover,.button:active,.contact-row:hover>span:last-child,.button:hover span{transform:none}
+  nav a::after{transition:none}
+}
