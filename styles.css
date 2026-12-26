@@ -121,10 +121,13 @@ nav a:hover{color:var(--green);text-decoration:none}
 }
 
 /* Portrait card in the About section */
-.intro-lead{display:grid;grid-template-columns:116px minmax(0,1fr);gap:15px;align-items:start}
-.intro-lead+p{margin-top:.85em}
-.portrait{margin:0;padding:6px;background:var(--card);border:1px solid var(--rule);border-radius:13px;align-self:start}
+.portrait{width:66%;max-width:280px;margin:2px 0 20px;padding:7px;background:var(--card);border:1px solid var(--rule);border-radius:13px}
 .portrait img{display:block;width:100%;height:auto;border-radius:8px}
 .js .portrait[data-reveal]{transform:translate3d(0,26px,0) scale(.965)}
 .js .portrait[data-reveal].is-in{transform:none}
-@media(min-width:730px){.intro-lead{grid-template-columns:168px minmax(0,1fr);gap:20px}.portrait{padding:7px}}
+@media(min-width:730px){
+  .about-grid{grid-template-columns:minmax(0,1.62fr) minmax(0,1fr)}
+  .intro{display:grid;grid-template-columns:222px minmax(0,1fr);column-gap:26px;align-items:start;max-width:none}
+  .portrait{grid-column:1;grid-row:1/span 4;width:100%;max-width:none;margin:0;padding:8px}
+  .intro p{grid-column:2}
+}
