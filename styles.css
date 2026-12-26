@@ -101,3 +101,21 @@ nav a:hover{color:var(--green);text-decoration:none}
   .work-card:hover,.skills li:hover,.contact-row:hover,.button:active,.contact-row:hover>span:last-child,.button:hover span{transform:none}
   nav a::after{transition:none}
 }
+
+/* wide case-study card on the work grid */
+.work-card-wide{grid-column:1/-1}
+.work-card-wide h3{font-size:clamp(1.5rem,5.6vw,2.05rem)}
+.work-card-wide .flow{margin-top:2px}
+.work-card-wide .button{align-self:flex-start;margin-top:14px}
+.wide-stats{display:grid;gap:12px;margin:16px 0 0;border-top:1px solid var(--rule);padding-top:14px}
+.wide-stats dt{font:700 .64rem/1.4 var(--mono);letter-spacing:.07em;color:var(--green)}
+.wide-stats dd{margin:2px 0 0;font-size:1.45rem;font-weight:800;letter-spacing:-.035em;line-height:1.1}
+.wide-stats em{display:block;font-style:normal;font-weight:400;font-size:.79rem;letter-spacing:0;color:var(--muted);margin-top:3px}
+@media(min-width:730px){
+  .work-card-wide{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:26px;align-items:start}
+  .wide-stats{margin:0;border-top:0;padding-top:0;border-left:1px solid var(--rule);padding-left:24px;align-self:stretch;align-content:start}
+}
+@media(max-width:560px){
+  .work-card-wide .flow{flex-direction:column;align-items:flex-start;gap:3px;min-height:0}
+  .work-card-wide .flow span[aria-hidden]{display:block;padding-left:7px;line-height:1;font-size:.8rem;color:var(--muted)}
+}
