@@ -113,4 +113,48 @@
       if (history.replaceState) history.replaceState(null, '', id);
     });
   });
+
+  /* Dashboard figures: count up from zero the first time the panel is in view. */
+  var counters = doc.querySelectorAll('.dash b[data-count]');
+
+  function format(value, decimals, suffix) {
+    var text = value.toLocaleString('en-US', { minimumFractionDigits: decimals, maximumFractionDigits: decimals });
+    return text + suffix;
+  }
+
+  function countUp(el) {
+    var target = parseFloat(el.getAttribute('data-count'));
+    var decimals = parseInt(el.getAttribute('data-decimals') || '0', 10);
+    var suffix = el.getAttribute('data-suffix') || '';
+    if (isNaN(target)) return;
+    if (reduce) { el.textContent = format(target, decimals, suffix); return; }
+    el.textContent = format(0, decimals, suffix);
+    var started = null;
+    var duration = 1100;
+    function step(now) {
+      if (started === null) started = now;
+      var progress = Math.min(1, (now - started) / duration);
+      var eased = 1 - Math.pow(1 - progress, 3);
+      el.textContent = format(target * eased, decimals, suffix);
+      if (progress < 1) window.requestAnimationFrame(step);
+      else el.textContent = format(target, decimals, suffix);
+    }
+    window.requestAnimationFrame(step);
+  }
+
+  if (counters.length) {
+    if (reduce || !canObserve) {
+      Array.prototype.forEach.call(counters, countUp);
+    } else {
+      var counterObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            countUp(entry.target);
+            counterObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.6 });
+      Array.prototype.forEach.call(counters, function (el) { counterObserver.observe(el); });
+    }
+  }
 })();

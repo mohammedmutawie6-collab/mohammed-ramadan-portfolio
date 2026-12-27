@@ -128,3 +128,78 @@ nav a:hover{color:var(--green);text-decoration:none}
 .js .portrait[data-reveal]{transform:translate3d(0,26px,0) scale(.965)}
 .js .portrait[data-reveal].is-in{transform:none}
 @media(min-width:730px){.intro-lead{grid-template-columns:168px minmax(0,1fr);gap:20px}.portrait{padding:7px}}
+
+/* ---------- toolkit dashboard (skills section) ---------- */
+.dash{border:1px solid var(--rule);border-radius:13px;background:var(--card);overflow:hidden}
+.dash-body{padding:13px}
+.dash-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-bottom:11px;border-bottom:1px solid var(--rule)}
+.dash-title{font-size:1.05rem;font-weight:800;letter-spacing:-.028em}
+.dash-live{font:700 .6rem/1 var(--mono);letter-spacing:.09em;color:var(--green);display:flex;align-items:center;gap:6px;white-space:nowrap}
+.dash-live i{width:7px;height:7px;border-radius:50%;background:var(--green);flex:0 0 auto}
+.js .dash-live i{animation:dash-ping 2.8s ease-out infinite}
+@keyframes dash-ping{0%{box-shadow:0 0 0 0 rgba(32,100,73,.42)}60%{box-shadow:0 0 0 7px rgba(32,100,73,0)}100%{box-shadow:0 0 0 0 rgba(32,100,73,0)}}
+.dash-tools{list-style:none;padding:0;margin:11px 0 0;display:grid;gap:7px}
+.tool{display:grid;grid-template-columns:40px minmax(0,1fr) auto;grid-template-areas:"icon text state";align-items:center;gap:10px;padding:9px 10px;border:1px solid var(--rule);border-radius:9px;background:var(--paper);transition:border-color .24s ease}
+.tool-icon{grid-area:icon;width:40px;height:40px;display:grid;place-items:center;border:1px solid var(--rule);border-radius:8px;background:var(--tint);color:var(--green)}
+.tool-icon svg{width:21px;height:21px;display:block}
+.tool-text{grid-area:text;min-width:0}
+.tool-text strong{display:block;font-size:.95rem;letter-spacing:-.02em;line-height:1.2}
+.tool-text .micro{margin-top:3px}
+.tool-note{display:block;margin-top:4px;color:var(--muted);font-size:.83rem;line-height:1.34}
+.tool-state{grid-area:state;justify-self:end;font:700 .56rem/1 var(--mono);letter-spacing:.09em;color:var(--green);border:1px solid var(--rule);border-radius:999px;background:var(--card);padding:6px 7px;white-space:nowrap}
+.dash-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-top:9px;padding-top:11px;border-top:1px solid var(--rule)}
+.kpi{padding:9px 8px;border:1px solid var(--rule);border-radius:9px;background:var(--paper)}
+.kpi b{display:block;font-size:clamp(1.02rem,4.6vw,1.42rem);font-weight:800;letter-spacing:-.045em;line-height:1;font-variant-numeric:tabular-nums}
+.kpi span{display:block;margin-top:6px;font:700 .55rem/1.3 var(--mono);letter-spacing:.07em;color:var(--green)}
+.dash-ticker{margin-top:9px;border:1px solid var(--rule);border-radius:9px;background:var(--tint);overflow:hidden;padding:8px 0;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 13%,#000 87%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 13%,#000 87%,transparent 100%)}
+.ticker-track{display:flex;width:max-content;animation:ticker 30s linear infinite}
+.ticker-half{font:700 .64rem/1 var(--mono);letter-spacing:.15em;color:var(--green);white-space:nowrap;padding-right:1.2em}
+@keyframes ticker{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+.dash:hover .ticker-track,.dash:focus-within .ticker-track{animation-play-state:paused}
+
+/* dashboard motion: tiles and icons arrive in order, numbers count up in site.js */
+.js .dash .tool{opacity:0;transform:translate3d(0,14px,0)}
+.js .dash .tool-icon{opacity:0;transform:scale(.55) rotate(-8deg)}
+.js .dash .kpi{opacity:0;transform:translate3d(0,10px,0)}
+.js .dash .dash-ticker{opacity:0}
+.js .dash.is-in .tool{opacity:1;transform:none;transition:opacity .5s ease,transform .62s cubic-bezier(.19,1,.22,1),border-color .24s ease}
+.js .dash.is-in .tool-icon{opacity:1;transform:none;transition:opacity .32s ease,transform .55s cubic-bezier(.19,1,.22,1)}
+.js .dash.is-in .kpi{opacity:1;transform:none;transition:opacity .5s ease,transform .6s cubic-bezier(.19,1,.22,1)}
+.js .dash.is-in .dash-ticker{opacity:1;transition:opacity .7s ease .25s}
+.js .dash.is-in .tool:nth-child(1){transition-delay:.1s}
+.js .dash.is-in .tool:nth-child(2){transition-delay:.2s}
+.js .dash.is-in .tool:nth-child(3){transition-delay:.3s}
+.js .dash.is-in .tool:nth-child(1) .tool-icon{transition-delay:.22s}
+.js .dash.is-in .tool:nth-child(2) .tool-icon{transition-delay:.32s}
+.js .dash.is-in .tool:nth-child(3) .tool-icon{transition-delay:.42s}
+.js .dash.is-in .kpi:nth-child(1){transition-delay:.34s}
+.js .dash.is-in .kpi:nth-child(2){transition-delay:.4s}
+.js .dash.is-in .kpi:nth-child(3){transition-delay:.46s}
+@media (hover:hover){.tool:hover{border-color:#a8bda0}}
+
+@media(min-width:730px){
+  .dash-body{padding:18px}
+  .dash-tools{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:13px}
+  .tool{grid-template-columns:44px minmax(0,1fr);grid-template-areas:"icon state" "text text";align-items:start;padding:13px;row-gap:9px}
+  .tool-icon{width:44px;height:44px}
+  .tool-text strong{font-size:1.02rem}
+  .tool-state{padding:6px 8px}
+  .dash-kpis{gap:10px;margin-top:11px;padding-top:13px}
+  .kpi{padding:12px}
+  .kpi b{font-size:1.7rem}
+  .kpi{padding:13px 14px}
+  .dash-ticker{padding:9px 0}
+}
+
+@media(prefers-reduced-motion:reduce){
+  .js .dash .tool,.js .dash .tool-icon,.js .dash .kpi,.js .dash .dash-ticker{opacity:1!important;transform:none!important;transition:none!important}
+  .ticker-track{animation:none!important}
+  .js .dash-live i{animation:none!important}
+}
+
+@media(max-width:359px){
+  .tool{grid-template-columns:36px minmax(0,1fr);grid-template-areas:"icon state" "text text";align-items:start;row-gap:8px}
+  .tool-icon{width:36px;height:36px}
+  .tool-icon svg{width:19px;height:19px}
+  .dash-live{font-size:.55rem}
+}
