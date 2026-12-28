@@ -212,3 +212,6 @@ nav a:hover{color:var(--green);text-decoration:none}
 /* work cards: the three-step flow stacks, so it never leaves a dangling arrow */
 .work-card .flow{flex-direction:column;align-items:flex-start;gap:3px;min-height:0}
 .work-card .flow span[aria-hidden]{display:block;padding-left:7px;line-height:1;font-size:.8rem;color:var(--muted)}
+
+/* work cards: the data-source line under a project description */
+.work-card p.fine{margin:-7px 0 14px;font-size:.79rem;line-height:1.42;color:var(--muted);font-style:italic;max-width:45ch}
